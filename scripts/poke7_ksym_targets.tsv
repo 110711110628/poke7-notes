@@ -1,0 +1,7 @@
+# BOOX Poke7 ksymtab patch targets (vmlinux link-time addresses, from vmlinux.elf symtab)
+# name<TAB>vaddr
+onyx_epdc_dispfb_sync_to_extbuf	0xffffff80085b93d0
+onyx_epdc_get_extbuf	0xffffff80085b8ef8
+onyx_epdc_extbuf_convert_gray	0xffffff80085b9210
+p_onyx_par	0xffffff800a1ff890
+mdp_fb_primary	0xffffff800a23cf38

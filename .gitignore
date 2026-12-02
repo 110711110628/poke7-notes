@@ -1,0 +1,29 @@
+# 固件与镜像产物（体积大，且涉及厂商版权）
+*.upx
+*.zip
+*.img
+*.bin
+*.elf
+*.cpio
+*.gz
+OUT/
+analysis/
+parts/
+backup/
+
+# 大日志
+*.log
+boot_kernel*.log
+poke7_disasm.json
+
+# 厂商二进制与密钥表（不随仓库分发，见 samples/README.md 的获取方式）
+samples/so/
+samples/keys/
+*.so
+boox_keys.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
