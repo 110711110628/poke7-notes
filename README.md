@@ -30,6 +30,12 @@
 | [samples/README.md](samples/README.md) | **如何从自己设备取 so + 提 key/iv + 解固件**（不随附厂商二进制） |
 | [scripts/README.md](scripts/README.md) | 脚本索引与用途 |
 | [docs/STATUS_2026-11-28_0930.md](docs/STATUS_2026-11-28_0930.md) | 某一时刻的状态快照（历史记录） |
+| [docs/FLASH_2026-12-07_V1105.md](docs/FLASH_2026-12-07_V1105.md) | **★ 4.2.3-rel_1105：OTA 解密 → Magisk 重打 → EDL 刷 boot_a → root/MAC 恢复全记录** |
+| [docs/SAFETY_PROTOCOL.md](docs/SAFETY_PROTOCOL.md) | 刷机安全协议：槽位取证、试跑路径、救援盘点、写前写后校验 |
+| [docs/AUDIT_BOOT_V1105.md](docs/AUDIT_BOOT_V1105.md) | v1105 Magisk 镜像独立审计（7 项） |
+| [docs/QEMU_VERIFY_V1105.md](docs/QEMU_VERIFY_V1105.md) | v1105 QEMU 模拟验证与判据修正 |
+| [docs/MAC_LOCATION.md](docs/MAC_LOCATION.md) | WiFi MAC 存储点定位（persist 根 / onyxconfig / 驱动清位） |
+| [docs/MODULES_V1105.md](docs/MODULES_V1105.md) | v1105 全量内核模块清单（28 个）与新旧 diff |
 
 ---
 
